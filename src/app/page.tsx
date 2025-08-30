@@ -4,6 +4,7 @@ export default function Home() {
   return (
     <div>
       <p>hello world</p>
+      <p>This is my nextJs project</p>
     </div>
   );
 }
