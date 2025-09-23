@@ -1,10 +1,10 @@
+import { Carousal } from "@/components";
 import Image from "next/image";
 
 export default function Home() {
   return (
-    <div>
-      <p>hello world</p>
-      <p>This is my nextJs project</p>
+    <div className="">
+      <Carousal />
     </div>
   );
 }
